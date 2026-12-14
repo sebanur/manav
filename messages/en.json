@@ -1,0 +1,118 @@
+{
+  "Header": {
+    "orders": "Orders",
+    "cart": "Cart",
+    "search": "Search for products or categories...",
+    "search-button": "Search"
+  },
+  "Metadata": {
+    "title": "MANAV | Fresh Produce",
+    "description": "Organic and fresh fruits, vegetables and grocery products"
+  },
+  "Footer": {
+    "rights": "Manav Market © {year} All Rights Reserved"
+  },
+  "LocaleSwitcher": {
+    "tr": "Turkish",
+    "de": "German",
+    "en": "English"
+  },
+  "Hero": {
+    "title-1": "Organic Products at Affordable Prices",
+    "desc-1": "Healthy eating with natural and organic products has never been easier",
+    "button-1": "Organic Products",
+    "title-2": "Natural and Organic Products",
+    "desc-2": "The freshest fruits and vegetables right at your fingertips. Your first step toward a healthy life starts with you",
+    "button-2": "Start Shopping"
+  },
+  "Features": {
+    "delivery-title": "Fast Delivery",
+    "delivery-description": "Same-day fast delivery",
+    "organic-title": "Fresh Products",
+    "organic-description": "Fresh products daily",
+    "price-title": "Affordable Prices",
+    "price-description": "The best prices",
+    "security-title": "Secure Shopping",
+    "security-description": "Secure shopping to high standards"
+  },
+  "Category": {
+    "meyveler": "Fruits",
+    "sebzeler": "Vegetables",
+    "sut-urunleri": "Dairy Products",
+    "et-urunleri": "Meat Products",
+    "firindan": "Bakery",
+    "icecekler": "Beverages",
+    "bakliyat": "Legumes"
+  },
+  "Product": {
+    "organic": "Organic",
+    "back-home": "Back to Home Page",
+    "product-info": "Product Information",
+    "category": "Category",
+    "origin": "Origin",
+    "freshness": "Freshness",
+    "unit": "Unit",
+    "stock": "Stock",
+    "yes": "Yes",
+    "no": "No",
+    "day": "day",
+    "delivery": "Same-day delivery available",
+    "tax": "VAT Included",
+    "status": "Stock status",
+    "values": "Nutritional Values",
+    "add": "Add to Cart",
+    "buy": "Buy Now",
+    "added": "{quantity} {unit} {name} added to cart"
+  },
+  "Cart": {
+    "added": "Product added to cart",
+    "action-failed": "Action failed",
+    "error": "An error occurred",
+    "title": "Shopping Cart",
+    "empty-title": "You haven't added any products to your cart yet",
+    "browse": "Browse Products",
+    "your-cart": "Your Cart",
+    "clear": "Clear",
+    "cleared": "Cart cleared",
+    "summary": "Order Summary",
+    "products-total": "Products Total",
+    "shipping": "Shipping",
+    "total": "Total",
+    "free": "Free",
+    "continue-shopping": "Continue Shopping",
+    "checkout": "Checkout",
+    "full-name": "Full name",
+    "phone": "Phone (e.g. 0555 123 45 67)",
+    "delivery-option": "Home delivery",
+    "pickup-option": "Store pickup",
+    "address": "Delivery address",
+    "redirecting": "Redirecting to the payment page...",
+    "min-order": "The minimum order amount is 50₺",
+    "decrease": "Decrease quantity",
+    "increase": "Increase quantity",
+    "remove": "Remove product from cart",
+    "add-to-cart": "Add to cart"
+  },
+  "Cancel": {
+    "title": "Payment Failed",
+    "desc": "A problem occurred while processing the payment",
+    "retry-later": "Please try again later",
+    "home": "Back to home page"
+  },
+  "Success": {
+    "title": "Payment Successful",
+    "my-orders": "My Orders",
+    "home": "Home",
+    "total-price": "Total Price",
+    "processing": "Your payment has been received. Your order will be listed within a few seconds."
+  },
+  "Orders": {
+    "title": "My Orders",
+    "not-found": "No Orders Found",
+    "back-home": "Back to Home Page",
+    "total": "Total",
+    "customer": "Customer",
+    "delivery-address": "Delivery Address",
+    "store-pickup": "Store Pickup"
+  }
+}

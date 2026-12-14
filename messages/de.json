@@ -1,0 +1,118 @@
+{
+  "Header": {
+    "orders": "Bestellungen",
+    "cart": "Warenkorb",
+    "search": "Produkte oder Kategorien suchen...",
+    "search-button": "Suchen"
+  },
+  "Metadata": {
+    "title": "MANAV | Frische Produkte",
+    "description": "Bio-Obst, frisches Obst, Gemüse und Lebensmittel"
+  },
+  "Footer": {
+    "rights": "Manav Market © {year} Alle Rechte vorbehalten"
+  },
+  "LocaleSwitcher": {
+    "tr": "Türkisch",
+    "de": "Deutsch",
+    "en": "Englisch"
+  },
+  "Hero": {
+    "title-1": "Bio-Produkte zum günstigen Preis",
+    "desc-1": "Gesund essen mit natürlichen und Bio-Produkten war noch nie so einfach",
+    "button-1": "Bio-Produkte",
+    "title-2": "Natürliche und Bio-Produkte",
+    "desc-2": "Das frischeste Obst und Gemüse immer griffbereit. Der erste Schritt zu einem gesunden Leben beginnt bei Ihnen",
+    "button-2": "Jetzt einkaufen"
+  },
+  "Features": {
+    "delivery-title": "Schnelle Lieferung",
+    "delivery-description": "Schnelle Lieferung am selben Tag",
+    "organic-title": "Frische Produkte",
+    "organic-description": "Täglich frische Produkte",
+    "price-title": "Günstige Preise",
+    "price-description": "Die besten Preise",
+    "security-title": "Sicher einkaufen",
+    "security-description": "Sicheres Einkaufen nach hohen Standards"
+  },
+  "Category": {
+    "meyveler": "Obst",
+    "sebzeler": "Gemüse",
+    "sut-urunleri": "Milchprodukte",
+    "et-urunleri": "Fleischprodukte",
+    "firindan": "Backwaren",
+    "icecekler": "Getränke",
+    "bakliyat": "Hülsenfrüchte"
+  },
+  "Product": {
+    "organic": "Bio",
+    "back-home": "Zurück zur Startseite",
+    "product-info": "Produktinformationen",
+    "category": "Kategorie",
+    "origin": "Herkunft",
+    "freshness": "Frische",
+    "unit": "Einheit",
+    "stock": "Lagerbestand",
+    "yes": "Ja",
+    "no": "Nein",
+    "day": "Tag",
+    "delivery": "Lieferung am selben Tag möglich",
+    "tax": "inkl. MwSt.",
+    "status": "Verfügbarkeit",
+    "values": "Nährwerte",
+    "add": "In den Warenkorb",
+    "buy": "Jetzt kaufen",
+    "added": "{quantity} {unit} {name} in den Warenkorb gelegt"
+  },
+  "Cart": {
+    "added": "Produkt in den Warenkorb gelegt",
+    "action-failed": "Vorgang fehlgeschlagen",
+    "error": "Ein Fehler ist aufgetreten",
+    "title": "Warenkorb",
+    "empty-title": "Sie haben noch keine Produkte in Ihren Warenkorb gelegt",
+    "browse": "Produkte ansehen",
+    "your-cart": "Ihr Warenkorb",
+    "clear": "Leeren",
+    "cleared": "Warenkorb geleert",
+    "summary": "Bestellübersicht",
+    "products-total": "Zwischensumme Produkte",
+    "shipping": "Versand",
+    "total": "Gesamt",
+    "free": "Kostenlos",
+    "continue-shopping": "Weiter einkaufen",
+    "checkout": "Zur Kasse",
+    "full-name": "Vor- und Nachname",
+    "phone": "Telefon (z. B. 0555 123 45 67)",
+    "delivery-option": "Lieferung an Adresse",
+    "pickup-option": "Abholung im Geschäft",
+    "address": "Lieferadresse",
+    "redirecting": "Weiterleitung zur Zahlungsseite...",
+    "min-order": "Der Mindestbestellwert beträgt 50₺",
+    "decrease": "Menge verringern",
+    "increase": "Menge erhöhen",
+    "remove": "Produkt aus dem Warenkorb entfernen",
+    "add-to-cart": "In den Warenkorb"
+  },
+  "Cancel": {
+    "title": "Zahlung fehlgeschlagen",
+    "desc": "Bei der Zahlungsabwicklung ist ein Problem aufgetreten",
+    "retry-later": "Bitte versuchen Sie es später erneut",
+    "home": "Zurück zur Startseite"
+  },
+  "Success": {
+    "title": "Zahlung erfolgreich",
+    "my-orders": "Meine Bestellungen",
+    "home": "Startseite",
+    "total-price": "Gesamtpreis",
+    "processing": "Ihre Zahlung ist eingegangen. Ihre Bestellung wird in wenigen Sekunden angezeigt."
+  },
+  "Orders": {
+    "title": "Meine Bestellungen",
+    "not-found": "Keine Bestellung gefunden",
+    "back-home": "Zurück zur Startseite",
+    "total": "Gesamt",
+    "customer": "Kunde",
+    "delivery-address": "Lieferadresse",
+    "store-pickup": "Abholung im Geschäft"
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "Header": {
+    "orders": "Sipariş",
+    "cart": "Sepet",
+    "search": "Ürün veya kategori ara...",
+    "search-button": "Ara"
+  },
+  "Metadata": {
+    "title": "MANAV | Taze Manav Ürünleri",
+    "description": "Organik ve taze meyve, sebze ve market ürünleri"
+  },
+  "Footer": {
+    "rights": "Manav Market © {year} Tüm Hakları Saklıdır"
+  },
+  "LocaleSwitcher": {
+    "tr": "Türkçe",
+    "de": "Almanca",
+    "en": "İngilizce"
+  },
+  "Hero": {
+    "title-1": "Organik Ürünler Uygun Fiyata",
+    "desc-1": "Doğal ve organik ürünlerle sağlıklı beslenme artık çok kolay",
+    "button-1": "Organik Ürünler",
+    "title-2": "Doğal ve Organik Ürünler",
+    "desc-2": "En taze meyve ve sebzeler elinizin altında. Sağlıklı yaşamın ilk adımı sizden başlıyor",
+    "button-2": "Alışverişe Başla"
+  },
+  "Features": {
+    "delivery-title": "Hızlı Teslimat",
+    "delivery-description": "Aynı gün hızlı teslimat",
+    "organic-title": "Taze Ürünler",
+    "organic-description": "Günlük taze ürünler",
+    "price-title": "Uygun Fiyatlar",
+    "price-description": "En uygun fiyatlar",
+    "security-title": "Güvenli Alışveriş",
+    "security-description": "Yüksek standartlarda güvenli alışveriş"
+  },
+  "Category": {
+    "meyveler": "Meyveler",
+    "sebzeler": "Sebzeler",
+    "sut-urunleri": "Süt Ürünleri",
+    "et-urunleri": "Et Ürünleri",
+    "firindan": "Fırından",
+    "icecekler": "İçecekler",
+    "bakliyat": "Bakliyat"
+  },
+  "Product": {
+    "organic": "Organik",
+    "back-home": "Ana Sayfaya Dön",
+    "product-info": "Ürün Bilgileri",
+    "category": "Kategori",
+    "origin": "Menşei",
+    "freshness": "Tazelik",
+    "unit": "Birim",
+    "stock": "Stok",
+    "yes": "Evet",
+    "no": "Hayır",
+    "day": "gün",
+    "delivery": "Aynı gün teslimat imkanı",
+    "tax": "KDV Dahil",
+    "status": "Stok durumu",
+    "values": "Beslenme Değerleri",
+    "add": "Sepete Ekle",
+    "buy": "Hemen Satın Al",
+    "added": "{quantity} {unit} {name} sepete eklendi"
+  },
+  "Cart": {
+    "added": "Ürün sepete eklendi",
+    "action-failed": "İşlem başarısız oldu",
+    "error": "Bir hata oluştu",
+    "title": "Alışveriş Sepeti",
+    "empty-title": "Henüz sepete ürün eklemediniz",
+    "browse": "Ürünlere Göz Atın",
+    "your-cart": "Sepetiniz",
+    "clear": "Temizle",
+    "cleared": "Sepet temizlendi",
+    "summary": "Sipariş Özeti",
+    "products-total": "Ürünler Toplamı",
+    "shipping": "Kargo",
+    "total": "Toplam",
+    "free": "Bedava",
+    "continue-shopping": "Alışverişe Devam Et",
+    "checkout": "Ödeme Yap",
+    "full-name": "Ad soyad",
+    "phone": "Telefon (ör. 0555 123 45 67)",
+    "delivery-option": "Adrese teslim",
+    "pickup-option": "Mağazadan alım",
+    "address": "Teslimat adresi",
+    "redirecting": "Ödeme sayfasına yönlendiriliyor...",
+    "min-order": "Minimum sipariş tutarı 50₺'dir",
+    "decrease": "Miktarı azalt",
+    "increase": "Miktarı artır",
+    "remove": "Ürünü sepetten kaldır",
+    "add-to-cart": "Sepete ekle"
+  },
+  "Cancel": {
+    "title": "Ödeme Başarısız Oldu",
+    "desc": "Ödeme işlemi gerçekleştirilirken bir sorun oluştu",
+    "retry-later": "Lütfen daha sonra tekrar deneyiniz",
+    "home": "Ana sayfaya Dön"
+  },
+  "Success": {
+    "title": "Ödeme Başarılı Oldu",
+    "my-orders": "Siparişlerim",
+    "home": "Anasayfa",
+    "total-price": "Toplam Fiyat",
+    "processing": "Ödemeniz alındı, siparişiniz birkaç saniye içinde listelenecek."
+  },
+  "Orders": {
+    "title": "Siparişlerim",
+    "not-found": "Sipariş Bulunamadı",
+    "back-home": "Ana Sayfaya Dön",
+    "total": "Toplam",
+    "customer": "Müşteri",
+    "delivery-address": "Teslimat Adresi",
+    "store-pickup": "Mağazadan Alım"
+  }
+}
