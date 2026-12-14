@@ -54,4 +54,8 @@ Users can browse products by category, view product details, add items to their 
 - Develop reusable, scalable, and maintainable application components.
 - Implement real-world e-commerce workflows.
 
+## 🎬 Project Preview
+
+![](manav.gif)
+
 ---
